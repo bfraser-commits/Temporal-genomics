@@ -15,7 +15,7 @@ pca_FIBR_temp_plink.sh
 
 #figure was plotted using R
 
-pca_plot.R
+pca_plot_rev.R
 
 #Whole genome population genomics
 
@@ -65,7 +65,7 @@ run_cvtk_chrs.sh
 
 FIBR_chr_test.py
 
-chr_plots_violin.R
+chr_plots_hist.R
 
 #to run cvtk on slims
 
@@ -75,22 +75,22 @@ slims_out_all.sh
 
 #to plot results
 
-plot_WG_percentile_calc.R
+hist_plots_pvalue_slims_cvtk.R
 
 diagnostic_plots.R
 
 
 #to plot and analyse AF direction of change 
 
-Allele_change_density_figures.R
+real_data_af_sum.R
 
-window_analysis_slim_vcf_cutoff_FINAL.R
+density_dynamic_plots_cand_winds.R
 
 #script to pull out annotations and run through GO analysis
 
 candidate_region_analysis.sh
 
-Biomart.R 
+gene_annotation.R
 
 
 
